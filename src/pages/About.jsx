@@ -47,6 +47,18 @@ const About = () => {
   const experiences = [
     {
       title: "WORK EXPERIENCE",
+      institution: "Sliktra - Digital Marketing & Software Solutions",
+      position: "Co-Founder | Technology & Software Projects",
+      startDate: "Current",
+      endDate: "",
+      description: [
+        "Lead the technology and software projects strategy for Sliktra",
+        "Oversee technical planning, software development, and project delivery",
+        "Provide digital marketing services and custom software solutions",
+      ],
+    },
+    {
+      title: "WORK EXPERIENCE",
       institution: "Freelance",
       position: "Freelance Web Developer",
       startDate: "2023",
@@ -228,7 +240,9 @@ const About = () => {
               {experiences.map((exp, i) => (
                 <Paper key={i} sx={{ p: 4, mb: 3, borderRadius: 6, position: 'relative', overflow: 'hidden', background: isDark ? 'rgba(30, 41, 59, 0.4)' : 'rgba(255, 255, 255, 0.6)', backdropFilter: 'blur(10px)', border: '1px solid', borderColor: 'divider' }}>
                   <Typography variant="h6" className="text-center" sx={{ fontWeight: 800, color: 'primary.main' }}>{exp.position}</Typography>
-                  <Typography variant="body2" sx={{ fontWeight: 600, mb: 2 }}>{exp.institution} | {exp.startDate} - {exp.endDate}</Typography>
+                  <Typography variant="body2" sx={{ fontWeight: 600, mb: 2 }}>
+                    {exp.institution} | {exp.endDate ? `${exp.startDate} - ${exp.endDate}` : exp.startDate}
+                  </Typography>
                   <Box component="ul" sx={{ pl: 2, m: 0 }}>
                     {exp.description.map((item, j) => (
                       <Typography component="li" key={j} variant="body2" sx={{ mb: 1, color: 'text.secondary' }}>{item}</Typography>
