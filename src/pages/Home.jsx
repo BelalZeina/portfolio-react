@@ -8,6 +8,15 @@ import About from './About';
 import Projects from './Projects';
 import Contact from './Contact';
 import Services from './Services';
+  const handleScrollTo = (id) => {
+    const section = document.getElementById(id);
+    if (section) {
+      section.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+    }
+  };
 
 const Home = () => {
   const { isDark } = useContext(ThemeContext);
@@ -54,8 +63,8 @@ const Home = () => {
           pt: { xs: 12, md: 0 },
           pb: { xs: 8, md: 0 },
           background: isDark 
-            ? 'radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.05) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.05) 0%, transparent 40%)'
-            : 'radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.03) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.03) 0%, transparent 40%)',
+            ? 'radial-gradient(circle at 10% 20%, rgba(232, 93, 37, 0.12) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(181, 45, 37, 0.12) 0%, transparent 40%)'
+            : 'radial-gradient(circle at 10% 20%, rgba(232, 93, 37, 0.10) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(181, 45, 37, 0.08) 0%, transparent 40%)',
         }}
       >
         <Container maxWidth="lg">
@@ -101,7 +110,7 @@ const Home = () => {
                       fontSize: { xs: '3rem', sm: '4rem', md: '5rem' },
                       fontWeight: 900,
                       mb: 2,
-                      background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                      background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
                     }}
@@ -154,14 +163,14 @@ const Home = () => {
                         py: 2,
                         fontSize: '1rem',
                         borderRadius: '100px',
-                        boxShadow: '0 10px 20px -5px rgba(99, 102, 241, 0.4)',
+                        boxShadow: '0 10px 20px -5px rgba(232, 93, 37, 0.4)',
                       }}
                     >
                       View Resume
                     </Button>
                     <Button
-                      component={Link}
-                      to="/contact"
+
+                      onClick={() => handleScrollTo('contact')}
                       variant="outlined"
                       size="large"
                       sx={{
@@ -193,7 +202,7 @@ const Home = () => {
                   sx={{
                     position: 'relative',
                     width: '100%',
-                    maxWidth: '400px',
+                    maxWidth: '420px',
                     mx: 'auto',
                     '&::before': {
                       content: '""',
@@ -212,21 +221,24 @@ const Home = () => {
                 >
                   <Box
                     sx={{
+                      height: { xs: '430px', sm: '520px' },
                       borderRadius: '24px',
                       overflow: 'hidden',
-                      boxShadow: '0 30px 60px -12px rgba(0,0,0,0.25)',
-                      background: 'background.paper',
+                      boxShadow: '0 30px 60px -12px rgba(13,11,32,0.35)',
+                      background: 'linear-gradient(135deg, #b52d25 0%, #e85d25 100%)',
                       lineHeight: 0
                     }}
                   >
                     <img
-                      src="images/profile-img-removebg-preview.png"
+                      src="images/me.png"
                       alt="Belal Zeina"
                       style={{
                         width: '100%',
-                        height: 'auto',
+                        height: '100%',
+                        objectFit: 'cover',
+                        objectPosition: '50% 20%',
                         display: 'block',
-                        background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(236, 72, 153, 0.1) 100%)'
+                        background: 'linear-gradient(135deg, #b52d25 0%, #e85d25 100%)'
                       }}
                     />
                   </Box>

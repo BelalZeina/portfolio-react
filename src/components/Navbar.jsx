@@ -126,7 +126,7 @@ const [activeSection, setActiveSection] = useState('home');
               sx={{ 
                 fontWeight: 800,
                 textDecoration: 'none',
-                background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
                 letterSpacing: '-0.02em',
@@ -159,7 +159,7 @@ const [activeSection, setActiveSection] = useState('home');
                       color: activeSection === item.id ? '#fff' : 'text.secondary',
                       background:
                         activeSection === item.id
-                          ? 'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)'
+                          ? 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)'
                           : 'transparent',
                       transition: 'all 0.3s ease',
                       '&:hover': {
@@ -184,7 +184,7 @@ const [activeSection, setActiveSection] = useState('home');
                     color: 'text.primary',
                     transition: 'all 0.3s ease',
                     '&:hover': {
-                      background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                      background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                       color: '#fff',
                       transform: 'rotate(12deg)',
                     }
@@ -251,7 +251,7 @@ const [activeSection, setActiveSection] = useState('home');
                     alignItems: 'center',
                     transition: 'all 0.3s ease',
                     '&:hover': {
-                      background: 'linear-gradient(135deg, rgba(99,102,241,0.1), rgba(236,72,153,0.1))',
+                      background: 'linear-gradient(135deg, rgba(232,93,37,0.1), rgba(181,45,37,0.1))',
                       transform: 'translateX(5px)',
                     }
                   }}

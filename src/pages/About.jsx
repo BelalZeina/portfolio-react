@@ -140,7 +140,7 @@ const About = () => {
         <motion.div variants={containerVariants} initial="hidden" animate="visible">
           {/* Header */}
           <motion.div variants={itemVariants}>
-            <Typography variant="h2" sx={{ textAlign: "center", mb: 8, fontSize: { xs: '2.5rem', md: '3.5rem' }, background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+            <Typography variant="h2" sx={{ textAlign: "center", mb: 8, fontSize: { xs: '2.5rem', md: '3.5rem' }, background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
               ABOUT ME
             </Typography>
           </motion.div>
@@ -168,9 +168,9 @@ const About = () => {
               <motion.div variants={itemVariants}>
                 <Grid className="row">
                   {[
-                    { icon: <GrProjects size={32} />, count: "+20", label: "Projects", color: "#6366f1" },
-                    { icon: <FaGithub size={32} />, count: "+75", label: "GitHub Repos", color: "#ec4899" },
-                    { icon: <FaUsers size={32} />, count: "+25", label: "Happy Clients", color: "#8b5cf6" },
+                    { icon: <GrProjects size={32} />, count: "+20", label: "Projects", color: "#e85d25" },
+                    { icon: <FaGithub size={32} />, count: "+75", label: "GitHub Repos", color: "#17142f" },
+                    { icon: <FaUsers size={32} />, count: "+25", label: "Happy Clients", color: "#d94a20" },
                     { icon: <FaBriefcase size={32} />, count: "3+", label: "Years Exp.", color: "#10b981" }
                   ].map((stat, i) => (
                     <Grid itemkey={i}   className="col-6 col-lg-3 mt-2">
@@ -223,7 +223,7 @@ const About = () => {
           <Grid container spacing={6}>
             <Grid item xs={12} md={6}>
               <Typography variant="h4" sx={{ mb: 4, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 2 }}>
-                <FaBriefcase color="#6366f1" /> Experience
+                <FaBriefcase color="#e85d25" /> Experience
               </Typography>
               {experiences.map((exp, i) => (
                 <Paper key={i} sx={{ p: 4, mb: 3, borderRadius: 6, position: 'relative', overflow: 'hidden', background: isDark ? 'rgba(30, 41, 59, 0.4)' : 'rgba(255, 255, 255, 0.6)', backdropFilter: 'blur(10px)', border: '1px solid', borderColor: 'divider' }}>
@@ -239,7 +239,7 @@ const About = () => {
             </Grid>
             <Grid item xs={12} md={6}>
               <Typography variant="h4" sx={{ mb: 4, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 2 }}>
-                <FaGraduationCap color="#ec4899" /> Education
+                <FaGraduationCap color="#17142f" /> Education
               </Typography>
               <Paper sx={{ p: 4, borderRadius: 6, background: isDark ? 'rgba(30, 41, 59, 0.4)' : 'rgba(255, 255, 255, 0.6)', backdropFilter: 'blur(10px)', border: '1px solid', borderColor: 'divider' }}>
                 <Typography variant="h6" className="text-center"  sx={{ fontWeight: 800, color: 'secondary.main' }}>{education.position}</Typography>

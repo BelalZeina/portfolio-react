@@ -10,8 +10,14 @@ const Projects = () => {
   const projectsPerPage = 6;
 
   const projects = [
+    { id: 23, name: 'العالمية للمعدات', image: 'images/alalamya-equipment.png', url: "https://alalamya-equipment.com/", technologies: ['vuejs', 'Laravel', 'MySQL'] },
+    { id: 22, name: 'sliktra', image: 'images/sliktra.png', url: "https://enduring-darkturquoise-turtle-16.hostingersite.com/", technologies: ['vuejs', 'Laravel', 'MySQL'] },
+    { id: 21, name: 'inova', image: 'images/inova.png', url: "https://inova-furniture.com/", technologies: ['vuejs', 'Laravel', 'MySQL'] },
+    { id: 20, name: 'تباين', image: 'images/tbayon.png', url: "https://lightblue-shrew-590046.hostingersite.com/", technologies: ['Livewire', 'Laravel', 'MySQL'] },
     { id: 17, name: 'delw2ty', image: 'images/delw2ty.png', url: "https://delw2ty.com/", technologies: ['React', 'Laravel', 'Livewire', 'MySQL'] },
     { id: 16, name: 'ديار النخبة', image: 'images/deiyar.png', url: "https://deiyar.com/", technologies: ['React', 'Laravel', 'MySQL'] },
+    { id: 19, name: 'masr-box', image: 'images/masr-box.png', url: "https://masr-box-web.softwareconnect.store/", technologies: ['React', 'Laravel', 'API', 'MySQL'] },
+    { id: 18, name: 'حسباتي', image: 'images/hsbaty.png', url: "https://hsabaty.com/", technologies: ['React', 'Laravel', 'API', 'MySQL'] },
     { id: 1, name: 'podcastonly', image: 'images/profile.png', url: "https://podcastonly.me/", technologies: ['React', 'Laravel', 'MySQL'] },
     { id: 2, name: 'hayatdiscount', image: 'images/hayat.png', url: "https://hayatdiscount.com/", technologies: ['Laravel', "React", 'MySQL'] },
     { id: 3, name: 'Seazera', image: 'images/seazera-1.png', url: "https://seazera.ashraf.zone/", technologies: ['Laravel', "Livewire", 'MySQL'] },
@@ -52,7 +58,7 @@ const Projects = () => {
       
       <Container maxWidth="lg">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-          <Typography variant="h2" sx={{ textAlign: 'center', mb: 2, fontWeight: 900, background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          <Typography variant="h2" sx={{ textAlign: 'center', mb: 2, fontWeight: 900, background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             PORTFOLIO
           </Typography>
           <Typography variant="h5" sx={{ textAlign: 'center', mb: 8, color: 'text.secondary', fontWeight: 500 }}>
@@ -92,7 +98,7 @@ const Projects = () => {
                       <h3 
                         className="h5 fw-bold"   
                         style={{
-                          background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                          background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                           WebkitBackgroundClip: 'text',
                           WebkitTextFillColor: 'transparent'
                         }}
@@ -103,8 +109,8 @@ const Projects = () => {
                         {project.technologies.map((tech, techIndex) => (
                           <span
                             key={techIndex}
-                            style={{background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)'}}
-                            className="badge bg-opacity-10 text-dark"
+                            style={{background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)'}}
+                            className="badge bg-opacity-10"
                           >
                             {tech}
                           </span>
@@ -122,13 +128,13 @@ const Projects = () => {
                             px: 2,
                             padding: .3,
                             marginBottom: 1,
-                            borderColor: '#64b5f6',
-                            color: '#64b5f6',
+                            borderColor: '#b52d25',
+                            color: '#e85d25',
                             '&:hover': {
                               transform: 'translateY(-3px)',
                               borderWidth: 2,
-                              background: 'linear-gradient(45deg, rgba(100, 181, 246, 0.1), rgba(244, 143, 177, 0.1))',
-                              borderColor: '#f48fb1'
+                              background: 'linear-gradient(45deg, rgba(232, 93, 37, 0.1), rgba(181, 45, 37, 0.1))',
+                              borderColor: '#b52d25'
                             }
                           }}
                         >
@@ -154,7 +160,7 @@ const Projects = () => {
                   borderRadius: 2,
                   fontWeight: 700,
                   '&.Mui-selected': {
-                    background: 'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)',
+                    background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                     color: 'white'
                   }
                 }

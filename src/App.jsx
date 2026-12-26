@@ -21,15 +21,15 @@ const getDesignTokens = (mode) => ({
   palette: {
     mode,
     primary: {
-      main: '#6366f1', // Indigo 500
-      light: '#818cf8',
-      dark: '#4f46e5',
+      main: '#e85d25',
+      light: '#ff7a45',
+      dark: '#c9431d',
       contrastText: '#ffffff',
     },
     secondary: {
-      main: '#ec4899', // Pink 500
-      light: '#f472b6',
-      dark: '#db2777',
+      main: '#17142f',
+      light: '#332d59',
+      dark: '#0d0b20',
     },
     background: {
       default: mode === 'dark' ? '#0f172a' : '#f8fafc', // Slate 900 / Slate 50
@@ -75,13 +75,13 @@ const getDesignTokens = (mode) => ({
           transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
           '&:hover': {
             transform: 'translateY(-2px)',
-            boxShadow: '0 10px 20px -10px rgba(99, 102, 241, 0.5)',
+            boxShadow: '0 10px 20px -10px rgba(232, 93, 37, 0.5)',
           },
         },
         containedPrimary: {
-          background: 'linear-gradient(135deg, #6366f1 0%, #a855f7 100%)',
+          background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
           '&:hover': {
-            background: 'linear-gradient(135deg, #4f46e5 0%, #9333ea 100%)',
+            background: 'linear-gradient(135deg, #c9431d 0%, #8f241f 100%)',
           },
         },
       },

@@ -22,19 +22,19 @@ const Services = () => {
       icon: <RiReactjsLine size={40} />,
       title: "Full-Stack Development",
       description: "Building seamless, high-performance applications bridging elegant frontends with robust backend architectures.",
-      color: "#6366f1"
+      color: "#e85d25"
     },
     {
       icon: <RiLayoutLine size={40} />,
       title: "Responsive UI/UX",
       description: "Crafting modern, mobile-first interfaces that provide delightful experiences across all devices and screen sizes.",
-      color: "#ec4899"
+      color: "#17142f"
     },
     {
       icon: <RiServerLine size={40} />,
       title: "Backend Engineering",
       description: "Architecting scalable server-side solutions and efficient databases to power complex digital platforms.",
-      color: "#8b5cf6"
+      color: "#d94a20"
     },
     {
       icon: <RiDatabase2Line size={40} />,
@@ -90,7 +90,7 @@ const Services = () => {
             sx={{
               textAlign: "center",
               mb: 2,
-              background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+              background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               fontWeight: 900,
@@ -148,7 +148,7 @@ const Services = () => {
                         width: "120px",
                         height: "120px",
                         borderRadius: "50%",
-                        background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                        background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                         opacity: 0.07,
                         filter: "blur(15px)",
                       }}
@@ -163,7 +163,7 @@ const Services = () => {
                         width: "70px",
                         height: "70px",
                         borderRadius: "16px",
-                        background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)',
+                        background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)',
                         color: "white",
                         marginBottom: "1rem",
                         boxShadow: "0 10px 20px rgba(59, 130, 246, 0.3)",

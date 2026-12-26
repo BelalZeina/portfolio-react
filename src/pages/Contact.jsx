@@ -14,7 +14,6 @@ import { FaFacebook, FaGithub, FaLinkedin, FaWhatsapp, FaPhone } from 'react-ico
 import { ThemeContext } from '../App';
 
 
-
 const Contact = () => {
   const { isDark } = useContext(ThemeContext);
   
@@ -62,7 +61,7 @@ const Contact = () => {
       description: 'Available for direct calls during business hours.',
       linkText: 'Call Me',
       link: 'tel:+201096685149',
-      color: '#6366f1'
+      color: '#e85d25'
     },
   ];
 
@@ -90,7 +89,7 @@ const Contact = () => {
       
       <Container maxWidth="lg">
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-          <Typography variant="h2" sx={{ textAlign: 'center', mb: 2, fontWeight: 900, background: 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          <Typography variant="h2" sx={{ textAlign: 'center', mb: 2, fontWeight: 900, background: 'linear-gradient(135deg, #e85d25 0%, #b52d25 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             GET IN TOUCH
           </Typography>
           <Typography variant="h5" sx={{ textAlign: 'center', mb: 8, color: 'text.secondary', fontWeight: 500 }}>

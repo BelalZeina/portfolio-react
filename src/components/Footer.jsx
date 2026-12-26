@@ -61,7 +61,7 @@ const Footer = () => {
           transform: 'translateX(-50%)',
           width: '100%',
           height: '1px',
-          background: 'linear-gradient(90deg, transparent, rgba(100, 181, 246, 0.3), transparent)',
+          background: 'linear-gradient(90deg, transparent, rgba(232, 93, 37, 0.3), transparent)',
         }}
       />
 
@@ -94,13 +94,13 @@ const Footer = () => {
                         borderColor: 'divider',
                         '&:hover': {
                           color: 'transparent',
-                          background: 'linear-gradient(45deg, #64b5f6, #f48fb1)',
+                          background: 'linear-gradient(45deg, #e85d25, #b52d25)',
                           backgroundClip: 'text',
                           WebkitBackgroundClip: 'text',
                           WebkitTextFillColor: 'transparent',
-                          borderColor: '#f48fb1',
+                          borderColor: '#b52d25',
                           transform: 'translateY(-2px)',
-                          boxShadow: '0 4px 12px rgba(100, 181, 246, 0.3)'
+                          boxShadow: '0 4px 12px rgba(232, 93, 37, 0.3)'
                         },
                         transition: 'all 0.3s ease'
                       }}
